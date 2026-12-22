@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="888" height="506" viewBox="0 0 888 506" role="img" aria-label="Architecture diagram. Operator's tools: the Mac and iPad apps (SwiftUI, Apple frameworks only) and the admin area in fixin Web (React, in the browser). The Mac and iPad apps run the bundled Core ML engines on the device and check every model against its manifest; results go to a local review list of photos, predictions and corrected labels, and checked engines are packaged for the signed catalog that the fixin apps update from. The two native apps share a training checklist through iCloud. The web admin talks to the fixin API (TypeScript, Node.js, Express), which keeps accounts, plans and settings in PostgreSQL and files in S3, and sends announcements by push to iPhone and Android and by email.">
+<defs><style>
+ .flow{stroke-dasharray:4 5;animation:fl 1.4s linear infinite} @keyframes fl{to{stroke-dashoffset:-9}}
+ @media (prefers-reduced-motion: reduce){.flow{animation:none}}
+</style></defs>
+<rect width="888" height="506" rx="18" fill="#05060d"/>
+<rect x="0.5" y="0.5" width="887" height="505" rx="18" fill="none" stroke="#3E48DA" stroke-opacity="0.35"/>
+<g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+ <text x="24" y="40" fill="#9B95AD" font-size="14" font-weight="700" letter-spacing="2">HOW FIXIN ADMIN FITS TOGETHER</text>
+ <rect x="600.7" y="62" width="273.3" height="404" rx="16" fill="#FFFFFF" fill-opacity="0.035" stroke="#3E48DA" stroke-opacity="0.35"/>
+ <text x="610.7" y="84" fill="#9B95AD" font-size="12" font-weight="700" letter-spacing="1.8">WHERE IT LANDS</text>
+ <rect x="307.3" y="62" width="273.3" height="404" rx="16" fill="#FFFFFF" fill-opacity="0.035" stroke="#3E48DA" stroke-opacity="0.35"/>
+ <text x="317.3" y="84" fill="#9B95AD" font-size="12" font-weight="700" letter-spacing="1.8">DOING THE WORK</text>
+ <rect x="14.0" y="62" width="273.3" height="404" rx="16" fill="#FFFFFF" fill-opacity="0.035" stroke="#3E48DA" stroke-opacity="0.35"/>
+ <text x="24.0" y="84" fill="#9B95AD" font-size="12" font-weight="700" letter-spacing="1.8">OPERATOR'S TOOLS</text>
+ <rect x="24.0" y="98.0" width="253.3" height="72" rx="12" fill="#3E48DA"/>
+ <text x="38.0" y="122.0" fill="#FFFFFF" font-size="15" font-weight="700">Mac and iPad apps</text>
+ <text x="38.0" y="142.0" fill="#DCE0FF" font-size="12.5">SwiftUI, Apple frameworks only</text>
+ <rect x="24.0" y="286.0" width="253.3" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="38.0" y="310.0" fill="#1C298D" font-size="15" font-weight="700">Admin area in fixin Web</text>
+ <text x="38.0" y="330.0" fill="#4A4F6A" font-size="12.5">React and TypeScript, in the</text>
+ <text x="38.0" y="346.0" fill="#4A4F6A" font-size="12.5">browser</text>
+ <rect x="317.3" y="98.0" width="253.3" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="331.3" y="122.0" fill="#1C298D" font-size="15" font-weight="700">Bundled engines</text>
+ <text x="331.3" y="142.0" fill="#4A4F6A" font-size="12.5">Core ML, run and checked on the</text>
+ <text x="331.3" y="158.0" fill="#4A4F6A" font-size="12.5">device</text>
+ <rect x="317.3" y="192.0" width="253.3" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="331.3" y="216.0" fill="#1C298D" font-size="15" font-weight="700">Training checklist</text>
+ <text x="331.3" y="236.0" fill="#4A4F6A" font-size="12.5">shared by Mac and iPad through</text>
+ <text x="331.3" y="252.0" fill="#4A4F6A" font-size="12.5">iCloud</text>
+ <rect x="317.3" y="286.0" width="253.3" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="331.3" y="310.0" fill="#1C298D" font-size="15" font-weight="700">fixin API</text>
+ <text x="331.3" y="330.0" fill="#4A4F6A" font-size="12.5">TypeScript, Node.js and Express</text>
+ <rect x="610.7" y="98.0" width="253.3" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="624.7" y="122.0" fill="#1C298D" font-size="15" font-weight="700">Engine packaging</text>
+ <text x="624.7" y="142.0" fill="#4A4F6A" font-size="12.5">ready for the signed catalog the</text>
+ <text x="624.7" y="158.0" fill="#4A4F6A" font-size="12.5">apps update from</text>
+ <rect x="610.7" y="192.0" width="253.3" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="624.7" y="216.0" fill="#1C298D" font-size="15" font-weight="700">Results to review</text>
+ <text x="624.7" y="236.0" fill="#4A4F6A" font-size="12.5">photos, predictions and corrected</text>
+ <text x="624.7" y="252.0" fill="#4A4F6A" font-size="12.5">labels</text>
+ <rect x="610.7" y="286.0" width="253.3" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="624.7" y="310.0" fill="#1C298D" font-size="15" font-weight="700">PostgreSQL and S3</text>
+ <text x="624.7" y="330.0" fill="#4A4F6A" font-size="12.5">accounts, plans, settings and</text>
+ <text x="624.7" y="346.0" fill="#4A4F6A" font-size="12.5">model files</text>
+ <rect x="610.7" y="380.0" width="253.3" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="624.7" y="404.0" fill="#1C298D" font-size="15" font-weight="700">Push and email</text>
+ <text x="624.7" y="424.0" fill="#4A4F6A" font-size="12.5">push to iPhone and Android,</text>
+ <text x="624.7" y="440.0" fill="#4A4F6A" font-size="12.5">notices by email</text>
+ <path class="flow" d="M279.3 134.0H313.3" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M308.3 129.0l5 5-5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M279.3 134.0H296.3V228.0H313.3" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M308.3 223.0l5 5-5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M279.3 322.0H313.3" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M308.3 317.0l5 5-5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M572.7 134.0H606.7" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M601.7 129.0l5 5-5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M572.7 134.0H586.3V228.0H606.7" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M601.7 223.0l5 5-5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M572.7 322.0H606.7" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M601.7 317.0l5 5-5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M572.7 322.0H599.9V416.0H606.7" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M601.7 411.0l5 5-5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="24" y="488" fill="#6E6987" font-size="12">The native apps own the engine side. The web admin owns accounts and messages.</text>
+</g>
+</svg>
